@@ -1,0 +1,3 @@
+- insert:
+    - id: ai-edits
+      name: '@local/dsh-ai-edits'

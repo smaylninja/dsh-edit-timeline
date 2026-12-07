@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI edit timeline",
+    "description": "Undo or redo individual AI file edits, revert one turn, or roll every AI edit back to before the first change."
+  }
+}
