@@ -1,4 +1,6 @@
-# AI edit timeline for DeepSeek Harness
+<p align="center"> 
+   <img src="icon_full.svg" width="512" align="middle" alt="">
+</p>
 
 Undo/redo timeline for file edits made by the agent (`write`, `edit`,
 `str_replace_editor`, `apply_patch`) — no Git commits and no asking the model to
